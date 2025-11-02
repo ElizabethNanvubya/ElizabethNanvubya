@@ -1,0 +1,200 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body{
+	font-family: Segoe UI,Roboto,Helvetica,Arial, sans-serif;
+	line-height: 1.6;
+	align-items: center;
+	background-repeat: no repeat;
+	background-size: cover;
+	background-attachment: fixed;
+
+
+}
+
+.container{
+	width: 50%;
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 20px 0;
+
+
+a{
+	text-decoration: none;
+	color:blue;
+	font-weight: bold;
+
+}
+
+nav{
+	background-color: white;
+	padding: 10px 0;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+nav ul{
+	list-style: none;
+	display: flex;
+	align-items: center;
+}
+
+nav ul li a:hover{
+	background-color: white;
+	border-radius: 4px;
+}
+
+
+footer{
+	background-color: white;
+	color:darkblue;
+	text-align: center;
+	padding: 20px 0;
+	margin-top: 40px;
+}
+
+
+.send-message-button{
+	background-color:deeppink ;
+	color: white;
+	padding: 12px 20px;
+	border: none;
+	border-radius: 8px;
+	cursor: pointer;
+	font-weight: bold;
+
+}
+
+#message-feedback{
+	height: 120px;
+	width:350px;
+}
+
+h1{
+	background-color: darkblue;
+	color: white;
+	padding: 15px 40px;
+	text-align:center;
+	justify-content: space-between;
+}
+
+
+
+}
+
+.text p{
+	color: deeppink;
+	font-size: 0.90 ;
+	font-weight: bold;
+
+}
+
+#home-page{
+	background-image: url("../images/image 2.jpeg");
+	min-height: 100vh;
+	padding: 20px;
+	box-sizing: border-box;
+	font-weight: bold;
+	text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+	font-size: 3.2sem;
+
+}
+
+#home-page::before{
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(0, 0, 0, 0.5);
+	z-index:1;
+}
+
+#home-page h1 {
+color: darkblue;
+font-size: 3em;
+text-align: center;
+display: inline-block;
+background-color: deeppink;
+padding: 0.5em;
+border-radius: 8px;
+}
+#home-page h2{
+	color: darkblue;
+}
+
+#home-page p{
+	text-align: left;
+	font-size: 2.0em;
+}
+
+#home-page h1{
+	text-align: center;
+	display: inline-block;
+	max-width: 80%;
+	padding: 15px 30px;
+	border: 3px;
+	border-radius: 10px;
+	font-weight: bold;
+	text-transform: uppercase;
+	background-color: transparent;
+	text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+}
+
+#home-page h6{
+	font-size: 1.5em;
+}
+
+#about-page{
+	text-align: center;
+	font-weight: bold;
+}
+
+#about-page h1{
+	color: darkblue;
+}
+
+#about-page{
+	background-image: url("../images/image 3.jpeg");
+}
+
+#about-page h2{
+	color: darkblue;
+}
+
+#about-page h3{
+	color: darkblue;
+}
+
+#contact-page{
+	background-image:url("../images/image 6.jpg");
+	text-align: center;
+	font-weight: bold;
+	font-size: 1.3rem;
+}
+
+#contact-page h1{
+	color: darkblue;
+}
+
+#contact-page h2{
+	color: darkblue;
+}
+
+#contact-page h3{
+	color: darkblue;
+}
+
+#contact-page label{
+	color: palevioletred;
+}		
+
+
+
+
+#home-page img{
+	border-radius: 20%;
+	box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2); 
+}
